@@ -7,3 +7,6 @@ pandas
 pywin32
 sentence-transformers
 easyocr
+python-docx
+pdfplumber
+pdf2image
